@@ -30,7 +30,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<title>เพิ่มข้อมูลลูกค้า</title>
+<title>เพิ่มข้อมูลลูกค้านะครับ i sus</title>
 
 <style>
 body {
