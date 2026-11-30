@@ -304,7 +304,7 @@ footer {
     <a href="product.php">ข้อมูลสินค้า</a>
     <a href="order.php">ข้อมูลคำสั่งซื้อ</a>
 
-    <div class="menu-title">ระบบจัดการ</div>
+    <div class="menu-title">ระบบจัดการตัวเอง</div>
 
     <a href="add_customer.php">+ เพิ่มลูกค้า</a>
     <a href="add_product.php">+ เพิ่มสินค้า</a>
